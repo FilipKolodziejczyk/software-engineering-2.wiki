@@ -1,5 +1,3 @@
-# Repo rules
-
 1. Our repo will follow the Github flow branching strategy.  
 ![image](https://user-images.githubusercontent.com/73260302/224418537-649c71f4-90bf-471e-849c-4719351e4ab9.png)
 2. Due to simplicity of the project, monorepo approach will be used.
