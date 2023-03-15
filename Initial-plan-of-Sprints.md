@@ -4,6 +4,6 @@ This list contains the estimated, initial plan for all 6 sprints. It is just an 
 1. Initial setup of project, creation of missing technical documentation
 2. PoC, CI setup
 3. Implementation of required features, Cloud infrastructure setup, CD setup
-4. Implementation of required features cont., Authentication introduction
-5. Implementation of required features cont., Integration tests, Containerisation
+4. Implementation of required features cont., Containerisation
+5. Implementation of required features cont., Integration tests, Authentication introduction
 6. Implementation of required features cont., Code refactoring
