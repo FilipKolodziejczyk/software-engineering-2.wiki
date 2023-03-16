@@ -16,3 +16,6 @@ More details may be found in relevant subpages.
 - [Figma file (view only)
 ](https://www.figma.com/file/GDBAnrSHF2CU4gGYCZ5xQ2/UI-Mockup?node-id=0%3A1&t=u2jfABBZ2UTay4PY-1)
 - [Github Project](https://github.com/users/FilipKolodziejczyk/projects/3) 
+
+## Database
+![Untitled](https://user-images.githubusercontent.com/121500868/225732895-1a2462c0-863e-4817-8452-658be6219a01.png)
